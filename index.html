@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>santOS · Santosh Reddy — CSE Student & Software Developer</title>
+  <meta name="description" content="Santosh Reddy — CSE undergrad at IIIT Hyderabad building distributed systems, systems software in C and full-stack apps." />
+  <meta name="theme-color" content="#04060b" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2304060b'/%3E%3Cpath d='M23 9H13a4 4 0 0 0 0 8h6a4 4 0 0 1 0 8H9' stroke='%2339ff88' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Santosh Reddy — Systems &amp; Backend Developer" />
+  <meta property="og:description" content="CSE undergrad at IIIT Hyderabad building distributed systems, systems software in C and full-stack apps." />
+  <meta name="twitter:card" content="summary" />
+  <!-- after deploying, add (with your real domain):
+  <link rel="canonical" href="https://YOUR-DOMAIN/" />
+  <meta property="og:url" content="https://YOUR-DOMAIN/" />
+  <meta property="og:image" content="https://YOUR-DOMAIN/og.png" />  and switch twitter:card to summary_large_image -->
+  <link rel="preload" href="fonts/Orbitron-900.woff2" as="font" type="font/woff2" crossorigin />
+  <noscript><style>#boot{display:none!important}</style></noscript>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <div id="boot" aria-hidden="true" hidden><div id="bootlog"></div><div class="boot-skip">click or press any key to skip</div></div>
+
+  <!-- background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-aurora"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-floor"></div>
+    <div class="bg-noise"></div>
+    <canvas id="matrix"></canvas>
+  </div>
+
+  <header id="topbar">
+    <button class="brand" id="brand" aria-label="santOS menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6.5H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H7" /></svg><span>santOS</span>
+    </button>
+    <nav class="menus" aria-label="Quick links">
+      <button data-open="projects">Projects</button>
+      <button data-open="skills">Skills</button>
+      <button data-open="mission">Education</button>
+      <button data-open="about">About</button>
+      <button data-open="contact">Contact</button>
+      <button data-open="terminal">Terminal</button>
+    </nav>
+    <div class="spacer"></div>
+    <div class="tray">
+      <span class="tray-item" id="netStatus" title="Network status"><i class="led"></i><span>online</span></span>
+      <span class="tray-item hide-sm" id="winCount" title="Open windows">0 windows</span>
+      <button class="tray-btn" id="soundBtn" aria-pressed="false" aria-label="Interface sound (off)" title="Interface sound">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" /><path class="wave" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" /><path class="mute" d="M16 9l6 6M22 9l-6 6" /></svg>
+      </button>
+      <time id="clock" class="tray-item"></time>
+    </div>
+  </header>
+
+  <main id="desktop">
+    <section id="hero" aria-labelledby="heroName" tabindex="-1">
+      <p class="kicker"><span class="led"></span><span id="heroKicker">IIIT Hyderabad · B.Tech CSE '28</span></p>
+      <h1 id="heroName" class="glitch" data-text="SANTOSH REDDY">SANTOSH REDDY</h1>
+      <p class="headline" id="heroHeadline"></p>
+      <p class="tagline" id="heroTagline"></p>
+      <div class="cta" id="heroCta"></div>
+      <p class="hint hide-touch">Click an icon, right-click the desktop, or press <kbd>Alt</kbd>+<kbd>`</kbd> to switch windows.</p>
+    </section>
+
+    <nav id="launcher" aria-label="Apps"></nav>
+
+    <section id="constellation" class="hide-sm"></section>
+
+    <nav id="icons" aria-label="Applications"></nav>
+    <div id="snapPreview" aria-hidden="true"></div>
+  </main>
+
+  <nav id="dock" aria-label="Taskbar"></nav>
+  <nav id="mnav" aria-label="Mobile navigation"></nav>
+
+  <div id="ctxmenu" role="menu" hidden></div>
+  <div id="switcher" role="listbox" aria-label="Window switcher" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="cursor" aria-hidden="true"><i></i></div>
+
+  <noscript>
+    <div class="noscript">
+      <h1>Mule Mohan Venkata Santosh Reddy</h1>
+      <p>I like building things from the socket up — a sharded, replicated document database, a distributed file system, a reliable transport protocol over UDP and a Unix shell in C. I also ship full-stack apps and retrieval-augmented LLM systems.</p>
+      <ul>
+      <li><b>Sharded-Docstore</b> — A MongoDB-inspired distributed JSON document database with sharding, synchronous replication and automatic failover. <a href="https://github.com/santhoshmstr143/Sharded-Docstore">source</a></li>
+      <li><b>LangOS Distributed File System</b> — A distributed file system in C with a naming server, storage servers and sentence-level concurrent editing. <a href="https://github.com/santhoshmstr143/OSN-Distributed_File_System">source</a></li>
+      <li><b>Felicity Event Management System</b> — Role-based event platform for IIIT's Felicity fest — registrations, QR tickets, merch payments and attendance. <a href="https://github.com/santhoshmstr143/Felicity">source</a> · <a href="https://felicity-ems-mstr.vercel.app">live</a></li>
+      <li><b>Research RAG Platform</b> — Upload PDFs and ask questions — hybrid search, cross-encoder reranking and streamed, cited answers. <a href="https://github.com/santhoshmstr143/research-rag-platform">source</a></li>
+      <li><b>Ride Safety Analysis System</b> — A Raspberry Pi rig on a two-wheeler that detects riding events and potholes in real time and streams a safety score to a web dashboard. <a href="https://github.com/santhoshmstr143/ESW-Two_Wheeler_Detection">source</a> · <a href="https://rider9600.github.io/Safety-index/">live</a></li>
+      <li><b>POSIX Shell</b> — A Unix shell in C99 with job control, pipelines, redirection and persistent history. <a href="https://github.com/santhoshmstr143/OSN-MP1/tree/main/shell">source</a></li>
+      <li><b>S.H.A.M. — Reliable UDP</b> — A TCP-like reliable transport protocol over UDP, for file transfer and two-way chat. <a href="https://github.com/santhoshmstr143/OSN-MP1/tree/main/networking">source</a></li>
+      </ul>
+      <p><a href="mailto:reddy.mule@students.iiit.ac.in">reddy.mule@students.iiit.ac.in</a> · <a href="https://github.com/santhoshmstr143">GitHub</a> · <a href="https://www.linkedin.com/in/mohan-venkata-santosh-reddy-340715381">LinkedIn</a></p>
+    </div>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
